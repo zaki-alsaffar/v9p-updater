@@ -7,7 +7,9 @@ If an app can't be updated automatically, it opens a page where you can download
 Download V9PUpdater.exe from the Releases page and run it.
 
 ## 0.2.0
-Auto update
+Adding setting
+-Dark theme
+-Check for update
 
 ## 0.1.0
 Frist Release
