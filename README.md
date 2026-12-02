@@ -8,8 +8,8 @@ Download V9PUpdater.exe from the Releases page and run it.
 
 ## 0.2.0
 Adding setting
--Dark theme
--Check for update
+- Dark theme
+- Check for update
 
 ## 0.1.0
 Frist Release
