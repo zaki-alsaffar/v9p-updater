@@ -1,1 +1,4 @@
 pyinstaller
+customtkinter
+pystray
+pillow
